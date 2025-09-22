@@ -1,0 +1,34 @@
+{
+  "mcpServers": {
+    "mcp-pyautogui": {
+      "command": "C:\\Users\\Paras\\anaconda3\\Scripts\\mcp-pyautogui.exe",
+      "args": [
+          "-y",
+    "pyautogui-mcp-server",
+    "--allow-input-control"
+      ]
+    },
+    "playwright": {
+      "command": "npx",
+      "args": [
+        "@playwright/mcp@latest"
+      ]
+    },
+    "airbnb": {
+    "command": "npx",
+    "args": [
+      "-y",
+      "@openbnb/mcp-server-airbnb",
+      "--ignore-robots-txt"
+    ]
+  },
+     "duckduckgo-search": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "duckduckgo-mcp-server"
+      ]
+  }
+      
+  }
+}
